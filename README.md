@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Who am I?<br><br>Hi, I’m ajmax547, a developer mainly focused on FiveM scripting. I enjoy building systems that are clean, functional, and optimized.<br><br>🚧 What am I currently working on?<br><br>I’m currently working on my own project Mythic RP, where I develop custom FiveM scripts (mostly ESX-based systems, UI, and gameplay features). Alongside that, I’m also improving my web development skills.<br><br>🛠 What tools do I use?<br><br>Lua (FiveM / ESX)<br><br>HTML & CSS<br><br>MySQL<br><br>📫 How to reach me?<br><br>Discord: ajmax547
+👋 Who am I?<br><br>Hi, I’m ajmax547, a developer mainly focused on FiveM scripting. I enjoy building systems that are clean, functional, and optimized.<br><br>🚧 What am I currently working on?<br><br>I’m currently working on project RWRP RP, where I develop custom FiveM scripts (mostly ESX-based systems, UI, and gameplay features). Alongside that, I’m also improving my web development skills.<br><br>🛠 What tools do I use?<br><br>Lua (FiveM / ESX)<br><br>HTML & CSS<br><br>MySQL<br><br>📫 How to reach me?<br><br>Discord: ajmax547
 
 
 ## 🌐 Socials:
